@@ -1,0 +1,60 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  margin: 10px 0;
+}
+
+#map {
+  height: 70vh;
+  width: 90%;
+  margin: 0 auto;
+  border: 2px solid #333;
+}
+
+#search-container {
+  text-align: center;
+  margin: 10px 0;
+}
+
+#search {
+  padding: 5px;
+  width: 250px;
+}
+
+#search-results {
+  margin-top: 10px;
+}
+
+#calendar-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border: 2px solid #333;
+  padding: 20px;
+  z-index: 1000;
+  max-width: 400px;
+}
+
+#calendar-popup.hidden {
+  display: none;
+}
+
+#calendar-popup button {
+  float: right;
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+#employee-calendar {
+  margin-top: 20px;
+}

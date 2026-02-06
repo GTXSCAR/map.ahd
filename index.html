@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>American Home Design Employee Map</title>
+  <link rel="stylesheet" href="style.css">
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+</head>
+<body>
+  <h1>American Home Design - Employee Map</h1>
+  
+  <!-- Search Box -->
+  <div id="search-container">
+    <input type="text" id="search" placeholder="Search employee or date (YYYY-MM-DD)">
+    <button id="search-btn">Search</button>
+    <div id="search-results"></div>
+  </div>
+
+  <!-- Map -->
+  <div id="map"></div>
+
+  <!-- Calendar Popup -->
+  <div id="calendar-popup" class="hidden">
+    <button id="close-popup">X</button>
+    <h3 id="popup-county">County</h3>
+    <div id="employee-calendar"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
